@@ -1,0 +1,7 @@
+{
+  "name": "Copy of SmartTrip ( Vibe-a-thon )",
+  "description": "An AI-powered trip planner that generates personalized itineraries, hotel recommendations, and travel tips using Google's Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
